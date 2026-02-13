@@ -1,0 +1,5 @@
+slack_sdk
+openai
+requests
+python-dotenv
+Pillow

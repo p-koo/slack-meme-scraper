@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+votes.json
+output/
+*.pyc
+.DS_Store
